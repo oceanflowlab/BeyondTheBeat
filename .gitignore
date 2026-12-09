@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Data, caches, checkpoints, and outputs
+data/
+runs/
+cache/
+models/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.wav
+*.mp4
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
