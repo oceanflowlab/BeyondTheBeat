@@ -1,0 +1,14 @@
+{
+  "upstream": "https://github.com/Stanford-TML/EDGE",
+  "license": "MIT (see LICENSE in this directory)",
+  "files": [
+    "model.py",
+    "utils.py",
+    "rotary_embedding_torch.py",
+    "skeleton.json (smpl_offsets and smpl_parents constants)"
+  ],
+  "changes": [
+    "Package-relative imports",
+    "Padding masks and variable-length null conditioning added to DanceDecoder"
+  ]
+}

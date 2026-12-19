@@ -1,0 +1,8 @@
+{
+  "upstream": "AIST++ / Fairmotion kinetic and geometric feature extractors (BSD License retained in source headers)",
+  "files": [
+    "kinetic.py",
+    "manual.py",
+    "helpers.py"
+  ]
+}
